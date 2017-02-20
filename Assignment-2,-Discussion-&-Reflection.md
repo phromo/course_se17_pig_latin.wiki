@@ -6,4 +6,5 @@ We split the work so that A. started on translation for a single word while M. s
 - `git pull --rebase`
 - `git stash pop`
 - `git mergetool`
+
 And interactively merging, I was quickly able to commit again.
