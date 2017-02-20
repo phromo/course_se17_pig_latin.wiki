@@ -11,6 +11,6 @@ see [[TechStack]] for an explanation of the components involved.
 ## Reflections
 
 - [[Assignment 1, Discussion]]
-- [[Assignment 2, Discussion]]
+- [[Assignment 2, Discussion & Reflection]]
 - [[Assignment 3, Discussion]]
 - [[Assignment 4, Discussion]]
