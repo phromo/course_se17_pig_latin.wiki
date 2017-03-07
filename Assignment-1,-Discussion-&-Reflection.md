@@ -6,3 +6,15 @@ In a world of ecosystems, being able to utilize community work is key. Therefore
 On top of this I added a CircleCI as the CI-as-a-service offering since it seemed less bloated compared to Travis. Fiddling around a bit with the Hello world sample I generated the skeleton with a library file `pigspeak.js` for defining business logic, `Hello.vue` for the main UI, and `pigspeak.spec.js` for the rspec-style unit tests.
 
 All set for further work!
+
+
+***
+
+## Apostolia
+My background on version control systems is on centralized version control and especially subversion. I had no previous experience on using git, unit testing and continuous integration tools, and this project is an opportunity to learn more and use them, as well as to get a first contact with javascript.  
+
+Martin had complete knowledge on how to set-up the tools and project's work-flow, and explained me everything in detail. I faced some problems installing dependencies - especially npm (I run fedora 22 on my machine), but apart from this, building and running the initial product on my computer was easy - as well as committing, pushing and pulling from the repository was pretty straightforward. 
+
+We then had a brainstorming session to identify features and set them as issues. Martin proposed to use Waffle as a project management solution, which I found to be a very handy tool. 
+
+At this point, I was mostly impressed by the variety of tools available, helping setting up projects and their pipeline. 
