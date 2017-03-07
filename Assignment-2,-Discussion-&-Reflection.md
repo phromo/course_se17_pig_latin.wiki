@@ -8,3 +8,12 @@ We split the work so that A. started on translation for a single word while M. s
 - `git mergetool`
 
 And interactively merging, I was quickly able to commit again.
+
+***
+
+## Apostolia
+In this iteration we started implementing the features we defined, using unit testing. I implemented simple features, trying to familiarize with javascript and unit tests. The project set-up was very interactive during development, which made the task much easier and we were committing when all tests were passing. 
+
+Committing, pulling and pushing using the basic recipe presented in the lecture wasn't a problem.
+
+This interactive, test-driven development proved to be very efficient. At this point, more knowledge on javascript and unit testing from my side, would have speed up and increase my contributions. 
