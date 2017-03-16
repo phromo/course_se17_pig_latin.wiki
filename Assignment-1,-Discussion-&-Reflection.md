@@ -15,6 +15,6 @@ My background on version control systems is on centralized version control and e
 
 Martin had complete knowledge on how to set-up the tools and project's work-flow, and explained me everything in detail. I faced some problems installing dependencies - especially npm (I run fedora 22 on my machine), but apart from this, building and running the initial product on my computer was easy - as well as committing, pushing and pulling from the repository was pretty straightforward. 
 
-We then had a brainstorming session to identify features and set them as issues. Martin proposed to use Waffle as a project management solution, which I found to be a very handy tool. 
+We then had a brainstorming session to identify features and set them as issues. Martin proposed to use (Waffle)[https://waffle.io/lindwaltz/course_se17_pig_latin] as a project management solution, which I found to be a very handy tool. 
 
 At this point, I was mostly impressed by the variety of tools available, helping setting up projects and their pipeline. 
