@@ -5,15 +5,14 @@ Most libraries and frameworks were selected by the starter template used: https:
 
 | Role          | Component     | Comment  |
 | ------------- |:-------------:| ---------:
-| Programming Language | Javascript | nodejs used for development-time evaluation and browser for runtime eval.|
-| User Interface Core | HTML/CSS/JS ||
-| User Interface Library | Vue.js ||
-| Build tool | webpack ||;
-| Dependency management | npm ||
-| Unit tests | karma ||
-| end to end tests | nightwatch + selenium ||
-| Continous Integration | CircleCI ||
-| Continous Deployment | CircleCI ||
-| Hosting (runtime) | GitHub pages ||
-| Hosting (VCS) | GitHub ||
+| Programming Language | Javascript | nodejs used for development-time evaluation and webbrowser for runtime eval.|
+| User Interface Core | HTML/CSS/JS | standard HTML.|
+| User Interface Library | Vue.js | databinding library.|
+| Build tool | webpack |  produces minified javascript. |
+| Dependency management | npm | handles 3rd party packages. |
+| Unit tests | karma | unit test runner (rspec influenced) |
+| Continous Integration | CircleCI | cloud CI/CD. |
+| Continous Deployment | CircleCI | cloud CI/CD. |
+| Hosting (runtime) | GitHub pages | free webpage hosting. |
+| Hosting (VCS) | GitHub | git project tracker. |
 |||
