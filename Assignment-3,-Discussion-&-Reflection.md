@@ -5,3 +5,6 @@ Working with feature branches was great considering the great tooling that comes
 I realize that working with PR is only suitable for some larger-sized features where collisions on the master is to be avoided. That said, I think the size-threshold for switching to feature branches is quite low/early (in terms of feature size and number of parallell committers). 
 
 We reviewed each others work. What I miss was being easily able to augment the PR with new commits. Perhaps that is possible, I will investigate it in the future.
+
+## Version v0.3
+View the code after this assignment as [Version 0.3](https://github.com/lindwaltz/course_se17_pig_latin/tree/v0.3)
