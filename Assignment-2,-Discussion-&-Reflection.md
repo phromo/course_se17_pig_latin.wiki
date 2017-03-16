@@ -16,4 +16,7 @@ In this iteration we started implementing the features we defined, using unit te
 
 Committing, pulling and pushing using the basic recipe presented in the lecture wasn't a problem.
 
-This interactive, test-driven development proved to be very efficient. At this point, more knowledge on javascript and unit testing from my side, would have speed up and increase my contributions. 
+This interactive, test-driven development proved to be very efficient. At this point, more knowledge on javascript and unit testing from my side, would have speed up and increase my contributions.
+
+## Version v0.2
+View the code after this assignment as [Version 0.2](https://github.com/lindwaltz/course_se17_pig_latin/tree/v0.2)
