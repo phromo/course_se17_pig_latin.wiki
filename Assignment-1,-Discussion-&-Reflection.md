@@ -17,4 +17,7 @@ Martin had complete knowledge on how to set-up the tools and project's work-flow
 
 We then had a brainstorming session to identify features and set them as issues. Martin proposed to use [Waffle](https://waffle.io/lindwaltz/course_se17_pig_latin) as a project management solution, which I found to be a very handy tool. 
 
-At this point, I was mostly impressed by the variety of tools available, helping setting up projects and their pipeline. 
+At this point, I was mostly impressed by the variety of tools available, helping setting up projects and their pipeline
+
+## Version v0.1
+View the code after this assignment as [version 0.1](https://github.com/lindwaltz/course_se17_pig_latin/tree/v0.1)
