@@ -60,11 +60,12 @@ I focused in their issue #7 https://github.com/laperss/wasp-software-course/issu
 5. `git commit -am "Implement rövarspråket for list of words in command line, no file support yet. Fixes partially issue #7."`
 6. `git push origin rovarspraket`
 7. I get the following error: 
-_> remote: Permission to laperss/wasp-software-course.git denied to apostoliaTsirikoglou._
-_> fatal: unable to access 'https://github.com/laperss/wasp-software-course.git/': The requested URL returned error: 403_
+_remote: Permission to laperss/wasp-software-course.git denied to apostoliaTsirikoglou.
+fatal: unable to access 'https://github.com/laperss/wasp-software-course.git/': The requested URL returned error: 403_
+
 I tried to fix the error by mostly trying fixes from http://stackoverflow.com/questions/7438313/pushing-to-git-returning-error-code-403-fatal-http-request-failed. Unfortunately I cannot not make it work and push my branch to their origin and do a PR. 
 
-_Any help would be valuable, so I can send them a PR with my contribution. _
+Any help would be valuable, so I can send them a PR with my contribution.
 
 ### Overall assignment reflection
 
