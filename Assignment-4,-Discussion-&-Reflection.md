@@ -1,5 +1,4 @@
 ## Martin Svenson, 2017-03-26
-
 I've reviewed two projects (the one above and below us in the course spreadsheet) and created pull requests for both
 - https://github.com/GustavHager/pig-latinizer/pull/15
 - https://github.com/laperss/wasp-software-course/pull/12
@@ -19,3 +18,5 @@ I reviewed https://github.com/laperss/wasp-software-course since the project *Gu
 #### Overall assignment reflection
 What is your general opinion on the assignment: Was it worthwhile? Too easy or too difficult? Do you have suggestions for improvements? How much of the optional tasks did you do? Document your reflections on the project wiki.
 
+# Version v.04
+Runnable version https://lindwaltz.github.io/course_se17_pig_latin/
