@@ -7,7 +7,10 @@ I realize that working with PR is only suitable for some larger-sized features w
 We reviewed each others work. What I miss was being easily able to augment the PR with new commits. Perhaps that is possible, I will investigate it in the future.
 
 ### PR created
-My review of a PR from Apostolia: https://github.com/lindwaltz/course_se17_pig_latin/pull/26
+My notes from the code review of a PR from Apostolia: https://github.com/lindwaltz/course_se17_pig_latin/pull/26
+
+### Overall code review reflections
+As part of the overall code review I removed some unused features that came with the template we started from (i.e, end-to-end testing). Additionally, I cleaned up the folder structure (reducing the number of folders) and added code comments to [pigspeak.js](https://github.com/lindwaltz/course_se17_pig_latin/blob/master/src/lib/pigspeak.js). Finally, as you can see in the PR I submitted to Apostolia, I created the function `map_words :: string (string -> string)` that captures the process of applying a word-based transformation to a text without touching delimiters.
 
 ### What went well ?
 I really liked how github merges the PR tentatively and displays information about the code resulting post-merge, and keeps this information updated in respect of the destination branch.
