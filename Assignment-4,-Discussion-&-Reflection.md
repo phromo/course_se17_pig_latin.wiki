@@ -73,7 +73,7 @@ The assignment was definitely worthwhile. It taught me a lot about git (that I d
 
 The level of difficulty was easy/medium, given that Martin set up the tools and pipeline and provided valuable help in any problem occurred and whenever I was lacking experience. Without a mentor it would have been difficult for me. 
 
-I also like the fact that I was able to see other approaches to solution from the rest of the teams. All 'n all, and assignment that motivated me to want to learn and use more VCS, realizing its importance. 
+I also like the fact that I was able to see other approaches to solution from the rest of the teams. All 'n all, it was a useful assignment that motivated me to want to learn and use more VCS, realizing its importance. 
 
 
 # Version v.04
