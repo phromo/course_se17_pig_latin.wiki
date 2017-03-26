@@ -34,7 +34,7 @@ Q: *What is your general opinion on the assignment: Was it worthwhile? Too easy 
 
 **Background**: I've been using VCS for 16 years and DVCS for the last 8 years. As such, I'm very familiar with `push` `pull` `merge` and `rebase` workflows and team coordination. Additionally, I've been using and managing CI-servers on and off for 6 years.
 
-I had not previously been tried yaml-based CI configuration that follows with the repository through forks and branches and I'm very happy with the experience as compared to *"disconnected"* CI-systems such as *Jenkins* or *TeamCity*. I have worked with tooling for pull requests, but since I lacked the yaml-CI connection, I had not seen it's full potential. Since this course, I've already started advocating such workflows at my company. Hence, I find this part of the course very worthwhile.
+I had not previously tried yaml-based CI configuration that follows with the repository through forks and branches and I'm very happy with the experience as compared to *"disconnected"* CI-systems such as *Jenkins* or *TeamCity*. I have worked with tooling for pull requests, but since I lacked the yaml-CI connection, I had not seen it's full potential. Since this course, I've already started advocating such workflows at my company. Hence, I find this part of the course very worthwhile.
 
 Additionally, I had not set up a full CI workflow for a modern javascript project. Also a nice experience.
 
