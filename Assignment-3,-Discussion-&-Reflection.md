@@ -22,5 +22,20 @@ It would be nice it was easier to augment PR with new commits without closing th
 How easy it was working with feature branches, I thought they would be much more heavyweight!
 It's also nice that one can remove these branches from the source repository ("archived branches") once done, so they dont accumulate over time.
 
+***
+
+## Apostolia
+At this point I received a PR from Martin: https://github.com/lindwaltz/course_se17_pig_latin/pull/25
+The code was perfect to my opinion, and passing all tests - so I didn't have much to do and merged it to the master! 
+
+At the same time I had created another branch (lang-fikonsprak) in order to implement support for fikonspråket (issue #18). Besides the fact that the main functionality was already there, and I had to just add fikospråket rules, I faced problems integrating the special Swedish characters, which resulted to fail unit tests (test-driven dev) and so I asked a code review from my colleague, in the PR that Martin has attached above. He nicely fixed the problems and merged to master.
+
+Code review and PR seems to be the right way to communicate through developers of the same product. It's a great help to have this option and is easy to handle in github. 
+
+I didn't find anything that I'd like to improve, but the PR I received from Martin was clean code and ready to merge. The one I send him was problematic and his comment reflects reasonable improvements. 
+
+I was also surprised of how useful is to work on a branch and keep everything clean and complete on master. It saves confusions, complications and errors. And then there are the PR to save conflicts during merging, great idea! 
+
+
 ## Version v0.3
 View the code after this assignment as [Version 0.3](https://github.com/lindwaltz/course_se17_pig_latin/tree/v0.3)
