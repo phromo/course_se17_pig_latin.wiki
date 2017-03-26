@@ -6,7 +6,18 @@ I realize that working with PR is only suitable for some larger-sized features w
 
 We reviewed each others work. What I miss was being easily able to augment the PR with new commits. Perhaps that is possible, I will investigate it in the future.
 
+### PR created
 My review of a PR from Apostolia: https://github.com/lindwaltz/course_se17_pig_latin/pull/26
+
+### What went well ?
+I really liked how github merges the PR tentatively and displays information about the code resulting post-merge, and keeps this information updated in respect of the destination branch.
+
+### What would you like to improve?
+It would be nice it was easier to augment PR with new commits without closing the PR and creating a new one, or requiring that the original creator augments it. As it stood, there was a couple of tests failing. It would have been nice if I could have commited a fix into the PR and then merged, instead of as occured, I merged the failing PR and then commited fixes.
+
+### What surprised you ?
+How easy it was working with feature branches, I thought they would be much more heavyweight!
+It's also nice that one can remove these branches from the source repository ("archived branches") once done, so they dont accumulate over time.
 
 ## Version v0.3
 View the code after this assignment as [Version 0.3](https://github.com/lindwaltz/course_se17_pig_latin/tree/v0.3)
