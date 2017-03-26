@@ -30,7 +30,20 @@ running `./piglet.py` fails due to the `+x` permission missing on the file, so I
 Overall the code is very clean, terse and highly readable. The per-word piglatin algorithm is at 12 lines and readable. The algorithm for handling sentences and text is at this stage very naive (splitting at spaces). It also has support for reading from a text file. 
 
 ### Overall assignment reflection
-**What is your general opinion on the assignment: Was it worthwhile? Too easy or too difficult? Do you have suggestions for improvements? How much of the optional tasks did you do? Document your reflections on the project wiki.**
+Q: *What is your general opinion on the assignment: Was it worthwhile? Too easy or too difficult? Do you have suggestions for improvements? How much of the optional tasks did you do? Document your reflections on the project wiki.*
+
+**Background**: I've been using VCS for 16 years and DVCS for the last 8 years. As such, I'm very familiar with `push` `pull` `merge` and `rebase` workflows and team coordination. Additionally, I've been using and managing CI-servers on and off for 6 years.
+
+I had not previously been tried yaml-based CI configuration that follows with the repository through forks and branches and I'm very happy with the experience as compared to *"disconnected"* CI-systems such as *Jenkins* or *TeamCity*. I have worked with tooling for pull requests, but since I lacked the yaml-CI connection, I had not seen it's full potential. Since this course, I've already started advocating such workflows at my company. Hence, I find this part of the course very worthwhile.
+
+Additionally, I had not set up a full CI workflow for a modern javascript project. Also a nice experience.
+
+Optional tasks done:
+* merge vs. rebase
+* code coverage
+* continuous code coverage
+* docker containers
+
 
 # Version v.04
 Runnable version https://lindwaltz.github.io/course_se17_pig_latin/
