@@ -5,3 +5,16 @@ I've reviewed two projects (the one above and below us in the course spreadsheet
 - https://github.com/laperss/wasp-software-course/pull/12
 
 One project responded very quickly and accepted the pull request (laperss). The other project (GustavHager) has not merged the PR nor responded to any communication attempts despite weekly reminders.
+
+#### Martin's review of laperss/wasp-software-course
+I reviewed https://github.com/laperss/wasp-software-course since the project *GustavHager* did not respond to communication attempts.
+`TODO - Write code review and email`
+`TODO - Tag as v0.4`
+
+#### What went well?
+#### What would you like to improve or do differently?
+#### What surprised you?
+
+#### Overall assignment reflection
+What is your general opinion on the assignment: Was it worthwhile? Too easy or too difficult? Do you have suggestions for improvements? How much of the optional tasks did you do? Document your reflections on the project wiki.
+
