@@ -7,7 +7,8 @@ I've reviewed two projects (the one above and below us in the course spreadsheet
 One project responded very quickly and accepted the pull request (laperss). The other project (GustavHager) has not merged the PR nor responded to any communication attempts despite weekly reminders. Finally, on 2017-03-20, they closed the PR without comment.
 
 #### Martin's review of laperss/wasp-software-course
-I reviewed https://github.com/laperss/wasp-software-course since the project *GustavHager* did not respond to communication attempts.
+I reviewed https://github.com/laperss/wasp-software-course since the project *GustavHager* did not respond to communication attempts. At the time of the review, they were somewhere in between v0.2 and v0.3, see https://github.com/laperss/wasp-software-course/tree/dae0d37a35cdfaf961e0233d898092b94ba07c74 for the reviewed version.
+
 `TODO - Write code review and email`
 `TODO - Tag as v0.4`
 
