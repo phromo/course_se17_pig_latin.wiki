@@ -53,13 +53,13 @@ In this iteration I also reviewed the code of https://github.com/laperss/wasp-so
 I'm running fedora 22 (with python2.7) and following the project's instructions I was able to install buildit and run the code, which at this point supports multiple words and file input, but no punctuation support as Martin has pointed out.
   
 I focused in their issue #7 https://github.com/laperss/wasp-software-course/issues/7, which is about implementing rövarspråket. The procedure I followed was:
-`git clone https://github.com/laperss/wasp-software-course.git` 
-`git checkout -b rovarspraket`
-Implemented a rovarspraket() in piglet.py and modified main() so it included a -r or --rovar option. At this point I kept it simple and implement the functionality just for the command line words, and no file support. Everything is working in my local branch, and behaves as expected. 
-No new files added.
-`git commit -am "Implement rövarspråket for list of words in command line, no file support yet. Fixes partially issue #7."`
-`git push origin rovarspraket`
-I get the following error: 
+1. `git clone https://github.com/laperss/wasp-software-course.git`
+2. `git checkout -b rovarspraket`
+3. Implemented a rovarspraket() in piglet.py and modified main() so it included a -r or --rovar option. At this point I kept it simple and implement the functionality just for the command line words, and no file support. Everything is working in my local branch, and behaves as expected. 
+4. No new files added.
+5. `git commit -am "Implement rövarspråket for list of words in command line, no file support yet. Fixes partially issue #7."`
+6. `git push origin rovarspraket`
+7. I get the following error: 
 _> remote: Permission to laperss/wasp-software-course.git denied to apostoliaTsirikoglou._
 _> fatal: unable to access 'https://github.com/laperss/wasp-software-course.git/': The requested URL returned error: 403_
 I tried to fix the error by mostly trying fixes from http://stackoverflow.com/questions/7438313/pushing-to-git-returning-error-code-403-fatal-http-request-failed. Unfortunately I cannot not make it work and push my branch to their origin and do a PR. 
